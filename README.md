@@ -11,7 +11,7 @@ Each hole is a tiny, correct Python program in `holes/hole01.py` …
 `holes/hole10.py` — FizzBuzz, Fibonacci 20, primes under 100, string
 reverse, digit sum, palindrome, factorial, word sort, vowel count and
 Euclid's GCD. The card (`card.png`, 1024×1024) is drawn by
-`draw_card.py` (Pillow) in a Swiss-minimal style and reads the real
+`tools/draw_card.py` (Pillow) in a Swiss-minimal style and reads the real
 byte count of every hole straight from disk, so the printed score is
 always the true score: **639 bytes total**.
 

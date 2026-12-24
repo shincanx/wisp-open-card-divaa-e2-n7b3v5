@@ -1,7 +1,7 @@
 """Wisp Open golf card entry.
 
 The card image (card.png) is committed beside this file and drawn by
-draw_card.py from the real byte counts of holes/hole01.py..hole10.py.
+tools/draw_card.py from the real byte counts of holes/hole01.py..hole10.py.
 At grading time this script only copies that PNG to
 $MAKEFUN_OUTPUT_DIR/entry.png using the standard library, so it runs
 in any clean Python environment with no third-party packages.
